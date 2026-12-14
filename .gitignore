@@ -1,0 +1,12 @@
+.DS_Store
+xcuserdata/
+*.xcworkspace/
+DerivedData/
+build/
+dist/
+*.mobileprovision
+*.ipa
+*.p12
+*.ink
+*.drawing
+Library.json
